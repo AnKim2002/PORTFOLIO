@@ -1,0 +1,17 @@
+{
+  "name": "selfportfolio",
+  "version": "1.0.0",
+  "description": "Ankit Maurya portfolio — Data Analyst & Business Intelligence",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "check": "node scripts/check.mjs"
+  },
+  "author": "Ankit Maurya",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "vite": "^8.0.14"
+  }
+}

@@ -1,0 +1,140 @@
+// Experience, Education, Skills, and Tools from Ankit Maurya's resume.
+export const EXPERIENCE = [
+  {
+    id: 'narola-diamonds-data-analyst',
+    title: 'Data Analyst',
+    organization: 'Narola Diamonds Pvt Ltd · Mumbai, MH',
+    period: 'May 2026 - Present',
+    highlights: [
+      'Prepare the diamond production priority list for the CEO, specifying exact size, shape, color, clarity, fluorescence, and lab for each requirement.',
+      'Analyze sold-stone data, sales team demand, and new RapNet arrivals to identify which diamonds to prioritize and which to reduce.',
+      'Build structured Excel decision sheets that bring sales, demand, and market data together to support data-driven production planning.',
+      'Track diamond market news and jewelry trends from sources such as Rapaport and JCK, summarizing key insights relevant to production.',
+      'Conduct market research on diamond demand, popular shapes, and buying trends, benchmarking findings against company sales data.',
+      'Research celebrity jewelry and engagement ring trends to identify emerging shapes and styles gaining market attention.',
+      'Present production recommendations directly to the CEO with clear, data-backed rationale across sales, demand, and market research.',
+    ],
+  },
+  {
+    id: 'raymond-lifestyle-data-analyst',
+    title: 'Data Analyst',
+    organization: 'Raymond Lifestyle Limited · Mumbai, MH',
+    period: 'Feb 2025 - Apr 2026',
+    highlights: [
+      'Manage and process large-scale datasets exceeding 2 million rows, identifying trends, patterns, and category-level insights to support business decisions.',
+      'Develop and maintain automated Power BI dashboards using DAX and Power Query to monitor inventory, sales, allocation, and operational performance.',
+      'Automated recurring reports, reducing the report generation timeline from 3–4 hours to approximately 30 minutes (~85% faster turnaround).',
+      'Maintain and manage Trade Show reports, ensuring accurate data tracking, timely updates, and effective reporting for business stakeholders.',
+      'Streamline data flow and reporting processes to improve data accuracy, efficiency, and accessibility for operational decision-making.',
+      'Collaborate with cross-functional teams to prepare yearly and management reports that support business growth, performance analysis, and strategic planning.',
+    ],
+  },
+  {
+    id: 'donear-industries-data-analyst',
+    title: 'Data Analyst',
+    organization: 'Donear Industries LTD · Mumbai, MH',
+    period: 'Aug 2023 – Jan 2025',
+    highlights: [
+      'Lead preparation and presentation of inventory ageing reports for brand leadership to support strategic planning.',
+      'Prepare detailed procurement and consumption MIS reports for Packaging, Chemicals, Dyes, Admin, and IT departments.',
+      'Conduct commercial export and freight cost comparisons to support EXIM operations and optimize logistics decisions.',
+      'Develop and maintain monthly budget review and variance analysis reports with actionable recommendations.',
+      'Manage consolidated reporting across 3 manufacturing plants and Head Office, ensuring data accuracy and consistency.',
+      'Clean, transform, and standardize large datasets to improve reporting reliability and long-term usability.',
+      'Automate recurring dashboards and reports using Excel VBA and Power BI, significantly reducing manual effort.',
+      'Generate and reconcile monthly financial MIS, including Shipment P&L and reconciliation reports.',
+      'Evaluate vendor performance through structured Vendor Evaluation Reports, supporting procurement decisions.',
+      'Streamlined purchase workflows using the SAP MM Module, improving order fulfillment speed by ~15% and compliance adherence by ~25%.',
+    ],
+    subSections: [
+      {
+        heading: 'Key Initiative — Procurement Automation (Excel VBA)',
+        bullets: [
+          'Designed and implemented a full-scale Excel VBA procurement automation framework covering PR validation, rate approval logic, PO extraction, supplier comparison, completed-task migration, and structured data transformation.',
+          'Automated PR sheet processing to detect PO entries, merge multi-column descriptions, migrate records into the PO module, and auto-clean residual PR data.',
+          'Eliminated manual extraction and reconciliation errors, ensuring error-free procurement MIS and improved workflow efficiency.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'prodocs-solutions-mis-executive',
+    title: 'MIS Executive',
+    organization: 'ProDocs Solutions · Mumbai, MH',
+    period: 'Feb 2022 – June 2023',
+    highlights: [
+      'Managed and maintained large datasets using Microsoft Excel for accurate, audit-ready reporting.',
+      'Prepared daily, weekly, and monthly MIS reports to support operational and business decisions.',
+      'Analyzed data using Excel functions (VLOOKUP, Pivot Tables, IF, etc.) to identify trends and anomalies.',
+      'Coordinated with different departments to collect, validate, and update required data.',
+      'Ensured data accuracy and resolved discrepancies across recurring reports.',
+      'Created dashboards and executive summaries using Excel for clear data visualization.',
+    ],
+  },
+];
+
+export const EDUCATION = [
+  {
+    id: 'msc-ai-mumbai-university',
+    degree: 'Master of Science in Technology – Artificial Intelligence',
+    institution: 'University of Mumbai',
+    location: 'Mumbai, Maharashtra',
+    score: 'SGPA: 8.10',
+    type: 'Degree',
+  },
+  {
+    id: 'bsc-it-tolani',
+    degree: 'Bachelor of Science in Information Technology',
+    institution: 'Tolani College of Commerce',
+    location: 'Mumbai, Maharashtra',
+    score: 'CGPA: 7.97',
+    type: 'Degree',
+  },
+  {
+    id: 'pw-skills-ds-genai',
+    degree: 'Professional Certification in Data Science with Generative AI',
+    institution: 'PW Skills',
+    location: '',
+    score: '',
+    type: 'Certification',
+  },
+  {
+    id: 'dvoc-data-analysis',
+    degree: 'Professional Program Data Analysis Certification',
+    institution: 'DVOC Institute',
+    location: 'Mumbai, Maharashtra',
+    score: '',
+    type: 'Certification',
+  },
+];
+
+export const SKILLS = [
+  'Python (Pandas, NumPy, Matplotlib, Seaborn)',
+  'SQL & Data Cleansing',
+  'Power BI (DAX, Power Query, Power Pivot)',
+  'Tableau',
+  'Advanced Excel & VBA Automation',
+  'Statistical Methods & Trend Analysis',
+  'Machine Learning (Regression, Decision Trees, SVM)',
+  'Deep Learning, NLP & Generative AI',
+  'REST APIs & SAP MM',
+];
+
+export const TOOLS = [
+  'Python',
+  'SQL',
+  'Power BI',
+  'DAX',
+  'Power Query',
+  'Power Pivot',
+  'Tableau',
+  'Excel VBA',
+  'SAP MM',
+  'Pandas',
+  'NumPy',
+  'Matplotlib',
+  'Seaborn',
+  'REST APIs',
+  'MS Teams',
+  'Agile',
+];
